@@ -3,14 +3,13 @@
 [![CI](https://github.com/terezakohutova/website-builder-agent/actions/workflows/test.yml/badge.svg)](https://github.com/terezakohutova/website-builder-agent/actions/workflows/test.yml)
 
 A Claude Code subagent and skill that build a multi-language marketing website from brief to go-live, plus
-three things that kept the original build honest, as working code: a browser QA harness that needs no npm
+three tools from the original build, as working code: a browser QA harness that needs no npm
 install, a hook that versions every file Claude edits, and a small reference build chain (i18n, runtime
 typography, SEO, sitemap, build lock). All three are tested in CI on Linux and Windows.
 
-**Why this exists.** On the real build, a layout fix passed a spot check and then failed in 18 of 24 page x
-width combinations. A page that renders proves nothing. This repository turns that lesson, and every other
-one from building, translating into five languages and launching a marketing site for a mobile app, into
-rules an agent follows and scripts that measure the result. The original site, its company and its figures
+On the real build, a layout fix passed a spot check and then failed in 18 of 24 page x width combinations.
+That lesson, and the others from building, translating into five languages and launching a marketing site
+for a mobile app, are written here as rules the agent follows and scripts that measure the result. The original site, its company and its figures
 are not in here.
 
 <p align="center">
@@ -78,7 +77,7 @@ Chrome at a time.
 
 | Path | What |
 |---|---|
-| [`.claude/agents/website-builder.md`](.claude/agents/website-builder.md) | The agent. Asks for the brief first, works in phases, keeps backups, never merges production or sends messages without approval. |
+| [`.claude/agents/website-builder.md`](.claude/agents/website-builder.md) | The agent. Asks for the brief first, works in phases, keeps backups, never merges production or sends messages without approval. Persona: Josef Hlávka, the Czech architect and builder; it shows only in chat. |
 | [`.claude/skills/website-build/SKILL.md`](.claude/skills/website-build/SKILL.md) | The route: 12 phases, 10 hard rules, and which reference to open when. |
 | [`references/01-architecture-pipeline-deploy.md`](.claude/skills/website-build/references/01-architecture-pipeline-deploy.md) | Folder layout, build chain and why the order matters, libraries, hosting config, CSP, redirects, the build lock, backups, incidents. |
 | [`references/02-design-typography-mockups.md`](.claude/skills/website-build/references/02-design-typography-mockups.md) | Tokens, type scale, fonts and diacritics, runtime line breaks, mockups from real screens, components, motion, a11y, a visual bug catalogue. |
