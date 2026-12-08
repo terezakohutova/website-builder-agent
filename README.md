@@ -1,4 +1,4 @@
-<img src=".github/brand/header.png" alt="Acc. No. 005 · Website Builder Agent: Build a multi-language marketing site from brief to go-live, written down from a real build." width="100%">
+<img src=".github/brand/header.png" alt="Website Builder Agent: Build a multi-language marketing site from brief to go-live, written down from a real build." width="100%">
 
 # Website Builder Agent
 
@@ -128,4 +128,4 @@ only for `inapp.mjs`, axe-core only for `axe.mjs`.
 
 ---
 
-<sub>Acc. No. 005 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
+<sub>Part of <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
