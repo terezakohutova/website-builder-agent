@@ -1,3 +1,5 @@
+<img src=".github/brand/header.png" alt="Acc. No. 005 · Website Builder Agent: Build a multi-language marketing site from brief to go-live, written down from a real build." width="100%">
+
 # Website Builder Agent
 
 [![CI](https://github.com/terezakohutova/website-builder-agent/actions/workflows/test.yml/badge.svg)](https://github.com/terezakohutova/website-builder-agent/actions/workflows/test.yml)
@@ -123,3 +125,7 @@ only for `inapp.mjs`, axe-core only for `axe.mjs`.
 ## License
 
 [MIT](LICENSE).
+
+---
+
+<sub>Acc. No. 005 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
